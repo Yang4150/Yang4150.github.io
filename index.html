@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>简洁页面 · 静心感受</title>
+    <style>
+        /* 极简重置 + 现代柔和风格 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #faf9f8;   /* 暖白基调，干净不刺眼 */
+            font-family: system-ui, -apple-system, 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Noto Sans', sans-serif;
+            line-height: 1.5;
+            color: #1e1e2a;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        /* 极简卡片容器 —— 干净留白，轻度圆角 */
+        .card {
+            max-width: 680px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 32px;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.03), 0 0 0 1px rgba(0, 0, 0, 0.01);
+            padding: 2.5rem 2rem;
+            transition: box-shadow 0.2s ease;
+        }
+
+        /* 可选：悬停微阴影加深一点点，增加质感，但依然简洁 */
+        .card:hover {
+            box-shadow: 0 20px 32px rgba(0, 0, 0, 0.05), 0 0 0 1px rgba(0, 0, 0, 0.02);
+        }
+
+        /* 标致性头区装饰 —— 一条轻盈细线 */
+        .accent-line {
+            width: 48px;
+            height: 3px;
+            background: #c0c4d4;
+            border-radius: 6px;
+            margin-bottom: 1.6rem;
+        }
+
+        /* 主标题 */
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+            margin-bottom: 1rem;
+            color: #111;
+            line-height: 1.2;
+        }
+
+        /* 优雅描述文本 */
+        .description {
+            font-size: 1.05rem;
+            color: #3b3b48;
+            margin-bottom: 2rem;
+            border-left: 2px solid #e9e9ef;
+            padding-left: 1rem;
+        }
+
+        /* 次要文字/引用块风格 */
+        .text-muted {
+            color: #6c6c7a;
+            font-size: 0.9rem;
+            margin-top: 1.5rem;
+            border-top: 1px solid #ececef;
+            padding-top: 1.2rem;
+        }
+
+        /* 按钮 —— 极简但明确 */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #ffffff;
+            border: 1px solid #d0d4dc;
+            border-radius: 40px;
+            padding: 0.6rem 1.4rem;
+            font-size: 0.9rem;
+            font-weight: 470;
+            color: #1e1e2a;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: inherit;
+            background: #fff;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background-color: #f6f6f9;
+            border-color: #b9bfca;
+            transform: translateY(-1px);
+        }
+
+        .btn:active {
+            transform: translateY(1px);
+        }
+
+        /* 简单网格布局展示元素（极简） */
+        .info-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+            justify-content: space-between;
+            margin: 1.8rem 0 1rem;
+        }
+
+        .info-item {
+            flex: 1;
+            min-width: 110px;
+            background: #fcfcfd;
+            border-radius: 20px;
+            padding: 0.8rem 1rem;
+            border: 1px solid #efeff2;
+            transition: background 0.1s;
+        }
+
+        .info-label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            color: #8e8e9c;
+            margin-bottom: 0.25rem;
+        }
+
+        .info-value {
+            font-size: 1rem;
+            font-weight: 470;
+            color: #2c2c38;
+        }
+
+        /* 响应式微调 */
+        @media (max-width: 520px) {
+            body {
+                padding: 1rem;
+            }
+            .card {
+                padding: 1.8rem;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+            .info-row {
+                flex-direction: column;
+                gap: 0.8rem;
+            }
+        }
+
+        /* 可选: 模拟日期动态显示的强调 */
+        .soft-highlight {
+            background: #f1f1f5;
+            border-radius: 20px;
+            padding: 0.1rem 0.4rem;
+            font-feature-settings: "tnum";
+            font-variant-numeric: tabular-nums;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <!-- 装饰细线 宁静感 -->
+    <div class="accent-line"></div>
+
+    <h1>片刻宁静</h1>
+    
+    <div class="description">
+        保持简洁，回归内容本身。<br>
+        少即是多，让信息自然而然地呼吸。
+    </div>
+
+    <!-- 极简信息卡片组 (适合展示任何你喜欢的简单数据) -->
+    <div class="info-row">
+        <div class="info-item">
+            <div class="info-label">此刻心境</div>
+            <div class="info-value">🌿 平和</div>
+        </div>
+        <div class="info-item">
+            <div class="info-label">设计格言</div>
+            <div class="info-value">极简 · 留白</div>
+        </div>
+        <div class="info-item">
+            <div class="info-label">灵感一刻</div>
+            <div class="info-value" id="liveTime">——</div>
+        </div>
+    </div>
+
+    <!-- 活泼但保持克制的按钮，用作简单反馈 -->
+    <button class="btn" id="greetBtn">轻触问候</button>
+    
+    <!-- 底部一句话 + 动态日期，保持简洁又有温度 -->
+    <div class="text-muted" id="dateFooter">
+        ✦ 今日 · 稍纵即逝的此刻
+    </div>
+</div>
+
+<script>
+    // 简洁纯净的javascript，仅用来显示实时时间+问候反馈，保持轻盈
+    (function() {
+        // 更新日期和时间的函数
+        function updateDateTime() {
+            const now = new Date();
+            // 格式化日期: YYYY年MM月DD日 星期X
+            const year = now.getFullYear();
+            const month = String(now.getMonth() + 1).padStart(2, '0');
+            const day = String(now.getDate()).padStart(2, '0');
+            const weekdays = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
+            const weekday = weekdays[now.getDay()];
+            
+            // 格式化时间: HH:MM:SS
+            const hours = String(now.getHours()).padStart(2, '0');
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            const timeStr = `${hours}:${minutes}:${seconds}`;
+            
+            // 更新底部显示完整日期+时间 (优雅纯粹)
+            const dateFooter = document.getElementById('dateFooter');
+            if (dateFooter) {
+                dateFooter.innerHTML = `✦ ${year}.${month}.${day} ${weekday} · ${timeStr}`;
+            }
+            
+            // 更新右侧“灵感一刻”展示动态时间，增加生动且简洁的细节
+            const liveTimeElem = document.getElementById('liveTime');
+            if (liveTimeElem) {
+                liveTimeElem.textContent = `${hours}:${minutes}`;
+            }
+        }
+
+        // 初始化时间，并每秒刷新 (轻量级)
+        updateDateTime();
+        setInterval(updateDateTime, 1000);
+        
+        // 按钮交互: 极简轻提醒 —— 使用原生 alert？不，为了体验友好，做一个小巧的非侵入式toast风格
+        // 但为了保持极简，我们在按钮旁边创建一个轻提示浮层? 为了更干净的体验，直接在控制台提醒+临时改变按钮文字瞬间反馈
+        const greetBtn = document.getElementById('greetBtn');
+        if (greetBtn) {
+            greetBtn.addEventListener('click', function(e) {
+                // 取得当前时间的小时，生成不同问候
+                const nowHour = new Date().getHours();
+                let greeting = '';
+                if (nowHour >= 5 && nowHour < 12) {
+                    greeting = '早安，愿今日清澈明朗 ☀️';
+                } else if (nowHour >= 12 && nowHour < 18) {
+                    greeting = '午后片刻，宜静心感受 🍃';
+                } else if (nowHour >= 18 && nowHour < 22) {
+                    greeting = '黄昏宁静，放松呼吸 🌇';
+                } else {
+                    greeting = '夜晚安恬，温柔入梦 🌙';
+                }
+                
+                // 记录原始文本，临时改变按钮文字内容产生温和反馈（不跳出弹窗，保持页面干净）
+                const originalText = greetBtn.textContent;
+                greetBtn.textContent = greeting;
+                // 增加一个临时类进行视觉反馈
+                greetBtn.style.opacity = '0.9';
+                greetBtn.style.backgroundColor = '#f4f4f9';
+                
+                // 2秒后恢复按钮原文本
+                setTimeout(() => {
+                    greetBtn.textContent = originalText;
+                    greetBtn.style.opacity = '';
+                    greetBtn.style.backgroundColor = '';
+                }, 1800);
+                
+                // 同时在底部日期栏附加一条瞬时的小提示（1.5秒后复原优雅格式）
+                const footerEl = document.getElementById('dateFooter');
+                const originalFooterHtml = footerEl.innerHTML;
+                footerEl.innerHTML = `✨ ${greeting} ✨`;
+                setTimeout(() => {
+                    // 但更新日期函数可能会覆盖，所以需要保留原格式 —— 由于定时器或许会和updateDateTime同时运行，但updateDateTime每秒都会重写
+                    // 为了防止覆盖太快，我们延迟时重新触发update? 只需要在恢复时把当前时间刷新一次即可，使用当前最新的时间文本重建。
+                    // 简单做法：直接依赖updateDateTime来重置内容，我们只需要恢复标志，但下次update就会重写。但是为了不闪烁，暂时在setTimeout里也刷新一次。
+                    // 但因为updateDateTime会保持覆盖，所以我们不做额外备份，让原函数刷新内容，更好。
+                    // 直接调用一下updateDateTime让底部内容刷新回实时时钟风格
+                    if (footerEl) {
+                        // 但因为updateDateTime里会覆盖内容，我们直接重新调用一次
+                        updateDateTime();
+                    }
+                }, 1800);
+            });
+        }
+
+        // 为页面增加一点极简的键盘支持: 按空格或回车也能触发同样问候（提升可访问性，但依旧简洁不累赘）
+        document.addEventListener('keydown', function(e) {
+            if (e.code === 'Space' || e.code === 'Enter') {
+                // 只有在按钮或非输入框区域按，才觉得是点按问候; 防止在输入框误触发 (没有输入框，但保留下)
+                const activeTag = document.activeElement?.tagName;
+                if (activeTag !== 'INPUT' && activeTag !== 'TEXTAREA' && activeTag !== 'BUTTON') {
+                    e.preventDefault();
+                    if (greetBtn) greetBtn.click();
+                }
+            }
+        });
+        
+        // 极简控制台输出美好句子（无侵入）
+        console.log('%c🌱 简洁页面已加载 — 少即是多，此刻正好', 'color: #5c6a7a; font-size: 12px;');
+    })();
+</script>
+</body>
+</html>
